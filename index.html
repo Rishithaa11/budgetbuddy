@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwind css</title>
+    <link href="https://tailwindcss.com/docs/max-width" rel="stylesheet">
+    <link href="https://fontawesome.com/" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+
+<body>
+
+    <body>
+        <header>
+            <div class="logo">Budget Buddy</div>
+            <div class="balance-amount">Rs 74,546</div>
+            </div>
+            <div class="user-profile">
+                <div class="user-avatar">R</div>
+                <span>Rishitha</span>
+            </div>
+        </header>
+        <div class="main-container">
+            <nav class="sidebar">
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <span>Dashboard</span>
+                    </li>
+                    <li class="nav-item">
+                        <span>Categories</span>
+                    </li>
+                    <li class="nav-item">
+                        <span>Reports</span>
+                    </li>
+                    <li class="nav-item">
+                        <span>Settings</span>
+                    </li>
+                </ul>
+            </nav>
+
+
+
+            <div class="content">
+                <div class="overview-cards">
+                    <div class="card">
+                        <div class="card-title">Total Balance</div>
+                        <div class="card-value">Rs 28,500</div>
+                    </div>
+
+
+                    <div class="card">
+                        <div class="card-title">Total Spent</div>
+                        <div class="card-value">Rs 15,348</div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-title">Savings</div>
+                        <div class="card-value">Rs 17,000</div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-title">Top spending category</div>
+                        <div class="card-value">Rs 12,000</div>
+                    </div>
+                </div>
+
+                <div class="transactions-section">
+                    <div class="transactions-header">
+                        <h2 class="section-title">Transaction Table</h2>
+                    </div>
+                    <table class="transactions-table">
+                        <thead>
+                            <tr>
+                                <th>Date</th>
+                                <th>Category</th>
+                                <th>Amount</th>
+                                <th>Type</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Jul 21, 2025</td>
+                                <td>Groceries</td>
+                                <td>Rs 15,000</td>
+                                <td><span class="transaction-type type-expense">Expense</span></td>
+                            </tr>
+                            <tr>
+                                <td>Jul 18, 2025</td>
+                                <td>Salary</td>
+                                <td>Rs 50,000</td>
+                                <td><span class="transaction-type type-income">Income</span></td>
+                            </tr>
+                            <tr>
+                                <td>Jul 21, 2025</td>
+                                <td>Restaurants</td>
+                                <td>Rs 14,800</td>
+                                <td><span class="transaction-type type-expense">Expense</span></td>
+                            </tr>
+                            <tr>
+                            <tr>
+                                <td>Jul 10, 2023</td>
+                                <td>Savings</td>
+                                <td>Rs 16,200</td>
+                                <td><span class="transaction-type type-savings">Savings</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="spending-breakdown mt-6">
+                    <div>
+                        <h2 class="section-title-spending-breakdown">Spending Breakdown</h2>
+                    </div>
+                    <h2>Food:</h2><span class="category-amount">Rs 380 / Rs 600</span>
+                    <div class="bg-indigo-400 mb-5 p-5 w-1/2"></div>
+                    <h2>Transport:</h2><span class="category-amount">Rs 320 / Rs 600</span>
+                    <div class="bg-indigo-400 mb-5 p-5 w-1/4"></div>
+                    <h2>Bill:</h2><span class="category-amount">Rs 380 / Rs 500</span>
+                    <div class="bg-indigo-400 mb-5 p-5 w-60"></div>
+                </div>
+            </div>
+        </div>
+    </body>
+
+</html>
